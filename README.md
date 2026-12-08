@@ -34,7 +34,7 @@ AI モードの会話を表示すると、画面の端に「ログをHTML化」�
 
 ## 注意
 
-- Google 側の画面構造に依存しているため、Google の仕様変更で動かなくなることがあります。その場合は [Issues](https://github.com/macgyverisms/google-ai-mode-to-inline-html/issues) で教えてください。
+- Google 側の画面構造に依存しているため、Google の仕様変更で動かなくなることがあります。その場合は [Issues](https://github.com/macgyverisms/google-ai-mode-to-inline-html/issues) か [ameblo のメッセージ](https://msg.ameba.jp/pub/send/index?toAmebaId=macgyverisms)で教えてください。
 - アメブロは1記事あたり6万字（全角は2字換算）が上限です。
 
 ---
