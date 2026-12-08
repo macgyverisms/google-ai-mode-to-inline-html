@@ -7,8 +7,9 @@ Google 検索の **AI モード**の会話を、吹き出し・見出し・表�
 1. ユーザースクリプト用の拡張機能を入れます。
    - Chrome / Edge / Firefox：[Tampermonkey](https://www.tampermonkey.net/)
    - Mac / iPhone / iPad の Safari：[Userscripts](https://apps.apple.com/app/userscripts/id1463298887)
-2. 次のリンクを開いてインストールします。
-   **[google-ai-mode-to-inline-html.user.js](https://raw.githubusercontent.com/macgyverisms/google-ai-mode-to-inline-html/main/google-ai-mode-to-inline-html.user.js)**
+2. 次のどちらかからインストールします。
+   - **[Greasy Fork のスクリプトページ](https://greasyfork.org/ja/scripts/609756)**（「インストール」ボタン）
+   - GitHub から直接：[google-ai-mode-to-inline-html.user.js](https://raw.githubusercontent.com/macgyverisms/google-ai-mode-to-inline-html/main/google-ai-mode-to-inline-html.user.js)
 
 更新は拡張機能の自動更新で入ります。
 
@@ -38,4 +39,4 @@ AI モードの会話を表示すると、画面の端に「ログをHTML化」�
 
 ---
 
-**English:** A userscript that converts Google Search *AI Mode* conversations into compact HTML using only inline `style` attributes (for blogs that do not allow CSS, such as Ameblo), or into plain text. Install it with Tampermonkey or Userscripts from the link above. MIT License.
+**English:** A userscript that converts Google Search *AI Mode* conversations into compact HTML using only inline `style` attributes (for blogs that do not allow CSS, such as Ameblo), or into plain text. Install it with Tampermonkey or Userscripts from [Greasy Fork](https://greasyfork.org/scripts/609756) or the GitHub link above. MIT License.
